@@ -1,0 +1,6 @@
+{
+  "name": "Creative Studio",
+  "description": "Local-first autonomous creative studio for scripts, fact-checking, 20 broadcast templates, graphics, and real on-device MP4/PNG/SRT export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

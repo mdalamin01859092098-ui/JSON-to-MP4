@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Creative Studio</string>
+    <string name="studio_brand_title">AUTONOMOUS CREATIVE STUDIO</string>
+    <string name="studio_offline_badge">100% LOCAL • ZERO API • OFFLINE</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_timeline">Timeline</string>
+    <string name="nav_design">Design</string>
+    <string name="nav_export">Export</string>
+    <string name="offline_fact_check_notice">Offline Mode — Live external fact-checking is unavailable. Verify claims with your own source documents.</string>
+    <string name="permission_audio_rationale">Microphone access is used only while recording local voiceover audio on your device. Audio is never uploaded.</string>
+    <string name="permission_audio_denied">Microphone permission denied. You can still generate offline voiceover via Text-to-Speech or import local audio files.</string>
+    <string name="content_desc_hero">Broadcast control room studio backdrop</string>
+    <string name="content_desc_play">Play or pause preview</string>
+    <string name="content_desc_prev_scene">Previous scene</string>
+    <string name="content_desc_next_scene">Next scene</string>
+    <string name="content_desc_add_scene">Add scene</string>
+    <string name="content_desc_delete_scene">Delete scene</string>
+    <string name="content_desc_move_up">Move scene earlier</string>
+    <string name="content_desc_move_down">Move scene later</string>
+    <string name="content_desc_export">Start local export</string>
+    <string name="content_desc_share">Share exported file</string>
+    <string name="content_desc_settings">Open studio settings</string>
+    <string name="content_desc_back">Navigate back</string>
+    <string name="content_desc_record">Record voiceover</string>
+    <string name="content_desc_pick_media">Pick image from device</string>
+</resources>
